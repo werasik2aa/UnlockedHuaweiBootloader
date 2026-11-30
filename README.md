@@ -17,7 +17,7 @@ Bootloaders added to program: QUALCOMM | KIRIN-HISI
 | Devices       | Unlocks | Checked | Devices    | Ability | Checked | Devices     | Unlocks | Checked | Devices     | Ability | Checked |
 | ------------- | :-----: | :-----: | ---------- | :-----: | :-----: | ----------- | :-----: | :---:   | ----------- | :-----: | :----:  |
 | ATU           |   ✅   |  ✅  | Che1-CL20     |   ✅   |  ✅  | SCL-L21        |   ❌   |  ✅  | FIG            |   ✅   |  ✅  |
-| AUM           |   ✅   |  ✅  | DLI           |   ⚠️   |  ❌  | SCC-UXX        |   ❌   |  ✅  | PE             |   ✅   |  ✅  |
+| AUM           |   ✅   |  ✅  | DLI           |   ✅   |  ✅  | SCC-UXX        |   ❌   |  ✅  | PE             |   ✅   |  ✅  |
 | ALE           |   ⚠️   |  ❌  | FDR           |   ✅   |  ✅  | SCL-CLXX       |   ❌   |  ✅  | PLK            |   ✅   |  ✅  |
 | ARE           |   ⚠️   |  ❌  | NIN-A1        |   ⚠️   |  ❌  | SCL-L01        |   ❌   |  ✅  | GRA            |   ✅   |  ✅  |
 | AGS           |   ✅   |  ✅  | G6-U-L-C      |   ✅   |  ✅  | KII-L21        |   ⚠️   |  ❌  | DUK            |   ⚠️   |  ✅  |
